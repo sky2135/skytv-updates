@@ -1,1 +1,10 @@
-{"schema":1,"packageName":"com.skymedia.skytvplayer","versionCode":14,"versionName":"1.0.0-beta.13","minSdk":23,"apkUrl":"https://github.com/sky2135/skytv-updates/releases/download/v1.0.0-beta.13/SKYtvPlayer-1.0.0-beta.13.apk","apkBytes":18381739,"sha256":"e59cf53be56ade22ad6e859deb31eee04f27ef198ac86790acf9538465079ef2"}
+{
+  "schema": 1,
+  "packageName": "com.skymedia.skytvplayer",
+  "versionCode": 16,
+  "versionName": "1.0.0-beta.15",
+  "minSdk": 23,
+  "apkUrl": "https://github.com/sky2135/skytv-updates/releases/download/v1.0.0-beta.15/SKYtvPlayer-1.0.0-beta.15.apk",
+  "apkBytes": 18529592,
+  "sha256": "f5001da0dc65467baaa8d05b1948843b1faf063d0ebf1836ab302f2ba7c6cdec"
+}
