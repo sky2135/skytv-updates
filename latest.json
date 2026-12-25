@@ -1,10 +1,11 @@
 {
   "schema": 1,
   "packageName": "com.skymedia.skytvplayer",
-  "versionCode": 23,
-  "versionName": "1.0.0-beta.22",
+  "versionCode": 24,
+  "versionName": "1.0.0-beta.23",
   "minSdk": 23,
-  "apkUrl": "https://github.com/sky2135/skytv-updates/releases/download/v1.0.0-beta.22/SKYtvPlayer-1.0.0-beta.22.apk",
-  "apkBytes": 17785202,
-  "sha256": "d50d78d29b9940ba518a609fc0096466c43512fa1c474e58127a526ed9a2735d"
+  "apkUrl": "https://github.com/sky2135/skytv-updates/releases/download/v1.0.0-beta.23/SKYtvPlayer-1.0.0-beta.23.apk",
+  "apkBytes": 17981800,
+  "sha256": "442990680aaadee9f6718c411854c43cc6e3a39df324b6031800308a0b804ad1",
+  "notes": "• Cleaner pages: names and pictures, and much less text.\n• Every channel, movie and show is listed once, with its sources, languages and qualities inside.\n• When a source stops, the next one starts by itself.\n• Movies and TV Shows have every title from the start. See all opens at once and keeps its order.\n• Up and Down go to the first card of a row, and rows no longer drift sideways.\n• Home keeps its rows. Live sports and On now stay when you leave and come back.\n• \"What you like to watch\" shows every choice on one page.\n• Hold OK on a channel to hide it. Settings, Viewing, Hidden channels brings it back.\n• The channel list goes round: Up on the first channel goes to the last one.\n• While watching live TV, press Right for the channels you watched before.\n• Settings, Help, Details for support says in plain words what went wrong."
 }
