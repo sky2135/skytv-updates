@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "packageName": "com.skymedia.skytvplayer",
-  "versionCode": 25,
-  "versionName": "2.0-beta",
+  "versionCode": 26,
+  "versionName": "2.1-beta",
   "minSdk": 23,
-  "apkUrl": "https://github.com/sky2135/skytv-updates/releases/download/v2.0-beta/SKYtvPlayer-2.0-beta.apk",
-  "apkBytes": 18230507,
-  "sha256": "b9310151f3b8cdae6eea28136d73a1a572aed41352f540e16767b7c213ce19e1",
-  "notes": "• Live TV's guide shows the current time as a line through all channels, and every programme in its own block.\n• Hold OK, and the menu opens while the button is still down.\n• The player's buttons are small icons. The one in use shows its name.\n• Subtitles can be bigger: Settings > Playback, or in the player.\n• Sports, News and the other kinds in Live TV's list open and close. A category without a channel for your choices is no longer listed.\n• Channel names are clean: no country codes, brackets, HD marks or symbols. Where a list mixes countries, the name says which one, such as Discovery · UK.\n• A channel for single games shows the game that its service has just put into its name, and never the old one.\n• Home and Sports today show a game as on now only while it is played. Announcements, repeats and overtime lines are out, and Home shows each game once. Sports today reaches the last game of the day.\n• Home opens complete: On now and what you were watching are in place from the start.\n• The highlight is on the page when the app opens and when you choose a page in the side menu.\n• The Sri Harmandir Sahib card on Home finds the live Kirtan again, and keeps its recordings when YouTube's list is down.\n• A TV show's page opens at once when you press OK, and its episodes come in sooner on small TV boxes.\n• Opening a title from Search no longer has to wait while new movies and shows are being saved.\n• The daily update of movies and shows is light now. It saves only what changed, and waits while you use the remote.\n• Search, Movies and TV Shows are faster on small TV boxes.\n• All languages of a show use the same pictures. A season that another copy of the show has is on its page too.\n• A show that has only a later season in your language says which one it is.\n• The app needs less memory, so small TV boxes close it less often."
+  "apkUrl": "https://github.com/sky2135/skytv-updates/releases/download/v2.1-beta/SKYtvPlayer-2.1-beta.apk",
+  "apkBytes": 18263266,
+  "sha256": "2c1cd025c466aad43eb3953ed227ff95011b84355128ca909b99726c377bdea0",
+  "notes": "• Episodes have their names, also where your service only numbers them.\n• Top rated begins with movies and shows that many people like.\n• When your service has a movie or show in English and once more in several languages, its page offers both.\n• Bulgarian, Albanian, Serbian, Croatian and Bosnian can be chosen: Settings > Viewing > What you like to watch.\n• Channels kept free for single games, such as ESPN+ 12, are listed only while they have one. \"Without a game\" at the end of the list opens the others.\n• Games with a country in their name, such as Canada vs. Norway, are no longer missing from Live TV.\n• A channel in several languages is listed for each of them. Star Sports, National Geographic and Nick of India are back for Hindi viewers."
 }
