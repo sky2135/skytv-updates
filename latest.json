@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "packageName": "com.skymedia.skytvplayer",
-  "versionCode": 26,
-  "versionName": "2.1-beta",
+  "versionCode": 27,
+  "versionName": "2.2-beta",
   "minSdk": 23,
-  "apkUrl": "https://github.com/sky2135/skytv-updates/releases/download/v2.1-beta/SKYtvPlayer-2.1-beta.apk",
-  "apkBytes": 18263266,
-  "sha256": "2c1cd025c466aad43eb3953ed227ff95011b84355128ca909b99726c377bdea0",
-  "notes": "• Episodes have their names, also where your service only numbers them.\n• Top rated begins with movies and shows that many people like.\n• When your service has a movie or show in English and once more in several languages, its page offers both.\n• Bulgarian, Albanian, Serbian, Croatian and Bosnian can be chosen: Settings > Viewing > What you like to watch.\n• Channels kept free for single games, such as ESPN+ 12, are listed only while they have one. \"Without a game\" at the end of the list opens the others.\n• Games with a country in their name, such as Canada vs. Norway, are no longer missing from Live TV.\n• A channel in several languages is listed for each of them. Star Sports, National Geographic and Nick of India are back for Hindi viewers."
+  "apkUrl": "https://github.com/sky2135/skytv-updates/releases/download/v2.2-beta/SKYtvPlayer-2.2-beta.apk",
+  "apkBytes": 18712215,
+  "sha256": "a1329d5e877845f4c260e2ded46563ae4c2cdc67d0d9afaec01ef5ebffdd144c",
+  "notes": "• A new logo.\n• Live TV numbers the channels of a category and puts them in a clear order: the NBC 15 stations stand together.\n• Search says where a channel is, and Show in Live TV takes you there.\n• Favorites go from A to Z.\n• A channel starts with the source that last worked, and Sources says how many there are.\n• SkyList is your own list of movies and TV shows. Hold OK on one to add it. It has its own row on Movies and TV Shows.\n• Movies and TV Shows each keep their own order, and Popular goes by what is popular today.\n• Menus, sources, cast and About this show have a new look.\n• Pick subtitles, their size and their timing while the movie goes on playing.\n• Episodes say what happens in them, also where your service leaves it out.\n• Search finds a name however you type it: greys anatomy, spiderman, espn2, tarak mehta, bbc 1.\n• Search puts the exact name first and goes on filling while titles load.\n• In Search, a channel for single games shows the whole game and when it begins.\n• Live sports on Home keeps more games, such as college football, and more channels for each.\n• In Live TV a coming game shows its time first, in your time zone, and only a game that is on is blue.\n• A movie or show in your language has its name in that language.\n• A copy with a poor picture is marked Low quality, and a better one opens first.\n• Names of movies and shows are no longer all in capitals.\n• Names of categories are clean, with the country written out: Belgium · DAZN PPV.\n• Channels with the same name say where they come from, such as NFL Network · USA Sports.\n• Live TV goes by what the channels of a category speak: 24/7 CineMania, 4K UHD and Caribbean appear for English.\n• Auto-hide also hides a category whose name says that it is for adults.\n• If your service sends an empty channel list by mistake, your channels stay."
 }
