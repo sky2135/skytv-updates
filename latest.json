@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "packageName": "com.skymedia.skytvplayer",
-  "versionCode": 28,
-  "versionName": "2.3-beta",
+  "versionCode": 29,
+  "versionName": "2.4-beta",
   "minSdk": 23,
-  "apkUrl": "https://github.com/sky2135/skytv-updates/releases/download/v2.3-beta/SKYtvPlayer-2.3-beta.apk",
-  "apkBytes": 19304453,
-  "sha256": "2bc3265b44cce12da0c023aaf629f64d5b06a0853b7972b80142d983d53dd631",
-  "notes": "• Movies and episodes with subtitles play to their end again. Before, the picture could stop near the end, and nothing else played until you closed the app. If the player gets stuck, the app now restarts it by itself.\n• Subtitles that you turn off stay off, in the next episode too, until you turn them on again.\n• Continue watching on Home is only for movies and TV shows now. The channels you watched last are under \"Recent channels\".\n• A show you follow stays in Continue watching after its newest episode, and moves to the front when a new episode is added.\n• Korean, Chinese, Filipino and Japanese can be picked now, for channels, movies and subtitles: in Settings, under \"What you like to watch\".\n• Don't want religious channels? Pick \"None\" under Faith channels, in setup or in Settings.\n• When you sign in, you choose the server yourself. Server 1 is no longer picked for you. If you are signed in already, nothing changes.\n• You can paste your login even when the copied text has more lines under it. If a login is wrong, the app says so in words, no longer with a number like HTTP 513.\n• Home and the start of the app run more smoothly on a slow TV box.\n• Setup is one page now, with \"Select all\" and Help. \"Run setup again\" in Settings keeps your choices until you finish it.\n• Live TV categories in Settings are easier to move, hide and show.\n• You can clear the History that opens beside a channel.\n• On a phone, the app has new pages made for touch."
+  "apkUrl": "https://github.com/sky2135/skytv-updates/releases/download/v2.4-beta/SKYtvPlayer-2.4-beta.apk",
+  "apkBytes": 19386506,
+  "sha256": "26d1509d2d856f5835ebe91d9a109ef3d088d78833aa31061206def90cf591c3",
+  "notes": "• If you skipped setup in an older version, channels for adults are hidden now. To see them, make a PIN in Settings, under \"Parental controls\".\n• Continue watching on Home keeps every movie you started, also one from Search or \"See all\". The one you played last comes first.\n• Live TV is easier to read: the name of the open category stands above its channels, and lines like \"NFL\" are headings between them.\n• \"All games today\" no longer shows old games as on now. A game that only one channel shows plays at once.\n• Start times of games are right in every time zone.\n• TV shows open their episodes sooner.\n• Movies and shows no longer say that they aren't available just after the lists were updated.\n• \"Movies for you\" and \"TV shows for you\" fill their row in every language.\n• \"About this show\" tells again in which language a show was made and which services have it.\n• Subtitles keep their size while the player's buttons are open.\n• One press of Back leaves a channel that can't play.\n• A channel tries its other sources too when the guide is late or can't be loaded.\n• Where words are typed already, such as in Search, you go on typing at their end.\n• On phones with Android 8 or older, the keyboard closes after a search.\n• On an Android tablet, the app has new pages made for touch and for a wider screen."
 }
